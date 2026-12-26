@@ -14,6 +14,10 @@ Zetech University.
 - [neuro_flow-v1.1](https://github.com/mkbvilds/neuro_flow-v1.1): a prototype
   for distributed PyTorch training over gRPC, with a Flask dashboard
 
+Earlier university projects in C++:
+[Banking-System-C-](https://github.com/mkbvilds/Banking-System-C-) and
+[Library-Management-System-C-](https://github.com/mkbvilds/Library-Management-System-C-).
+
 ## Links
 
 - Website: [minerai.space](https://minerai.space)
